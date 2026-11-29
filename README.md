@@ -1,7 +1,8 @@
 # Testimonials Grid Section
 
-A responsive testimonials grid built with semantic HTML and Tailwind CSS,
-showcasing five coding bootcamp graduates and their experiences.
+A responsive page presenting the experiences of five coding bootcamp graduates.
+Built with semantic HTML and Tailwind CSS, it displays complete testimonials
+in one column on mobile, two on tablets, and four on desktop.
 
 This project is a solution to the
 [Testimonials grid section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/testimonials-grid-section-Nnw6J7Un7).
@@ -13,7 +14,6 @@ This project is a solution to the
 - [Overview](#overview)
   - [The challenge](#the-challenge)
   - [Solution screenshots](#solution-screenshots)
-- [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
   - [Implementation](#implementation)
@@ -22,6 +22,7 @@ This project is a solution to the
 - [Reflection](#reflection)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
+- [Links](#links)
 - [Useful resources](#useful-resources)
 - [Author](#author)
 - [Acknowledgments](#acknowledgments)
@@ -67,17 +68,6 @@ _Viewport: 375 × 812 px. Full-page screenshot: 375 × 1955 px._
 
 Screenshots captured on 24 November 2026. Use the image links above to inspect
 the full-size desktop and mobile captures.
-
-## Links
-
-- [Live demo — earlier vanilla CSS implementation](https://pettik-testimonials-grid-section.netlify.app/)
-- [Source code — current Tailwind CSS implementation](https://github.com/pettik/FrontendMentor--testimonials-grid-tailwind-css)
-- [Frontend Mentor challenge](https://www.frontendmentor.io/challenges/testimonials-grid-section-Nnw6J7Un7)
-
-> **Deployment note:** The Netlify demo was checked on 27 November 2026
-> and returned HTTP 200. It hosts the earlier vanilla CSS implementation.
-> The screenshots above show this repository's Tailwind CSS version.
-> Redeploy this repository to update the public demo to match these screenshots.
 
 ## My process
 
@@ -177,10 +167,6 @@ and detailed comparison with the challenge design remain future improvements.
 
 ### What I learned
 
-This project helped me improve my understanding of responsive
-CSS Grid layouts and how Tailwind CSS utilities can be used
-to build structured and maintainable interfaces.
-
 One of the main challenges was implementing a multi-column layout
 while preserving the natural reading order of the testimonials
 on smaller screens.
@@ -202,7 +188,7 @@ the layout remains accessible across different devices.
 
 ### Continued development
 
-In future projects, I would like to focus on:
+The next improvements for this solution are:
 
 - Improving reusable Tailwind CSS component architecture.
 - Further exploring advanced CSS Grid techniques.
@@ -210,6 +196,17 @@ In future projects, I would like to focus on:
 - Refining visual accuracy against the challenge design.
 - Exploring self-hosted fonts for better performance.
 - Deploying the updated Tailwind CSS implementation.
+
+## Links
+
+- [Live demo — earlier vanilla CSS implementation](https://pettik-testimonials-grid-section.netlify.app/)
+- [Source code — current Tailwind CSS implementation](https://github.com/pettik/FrontendMentor--testimonials-grid-tailwind-css)
+- [Frontend Mentor challenge](https://www.frontendmentor.io/challenges/testimonials-grid-section-Nnw6J7Un7)
+
+> **Deployment note:** The Netlify demo was checked on 27 November 2026
+> and returned HTTP 200. It hosts the earlier vanilla CSS implementation.
+> The screenshots above show this repository's Tailwind CSS version.
+> Redeploy this repository to update the public demo to match these screenshots.
 
 ## Useful resources
 
