@@ -56,7 +56,7 @@ finished loading. The page implementation has not changed since capture.
 
 ![Finished Tailwind solution on desktop, with five testimonials arranged in a four-column grid](images/solution-desktop.png)
 
-_Viewport and full-page screenshot: 1440 × 900 px._
+_Viewport and full-page screenshot: 1440 × 1029 px._
 
 #### Mobile
 
@@ -66,23 +66,20 @@ _Viewport and full-page screenshot: 1440 × 900 px._
 
 _Viewport: 375 × 812 px. Full-page screenshot: 375 × 1955 px._
 
-Screenshots captured on 24 November 2026. Use the image links above to inspect
+Screenshots captured on 30 November 2026. Use the image links above to inspect
 the full-size desktop and mobile captures.
 
 ## My process
 
 ### Built with
 
-- Semantic HTML5
-- Tailwind CSS 3.4
-- CSS Grid
-- Flexbox
-- Mobile-first workflow
-- Responsive design
-- Custom Tailwind components
-- Autoprefixer
-- Google Fonts — Barlow Semi Condensed
-- Git and GitHub
+- Semantic HTML: `main`, `article`, `header`, `blockquote`, and descriptive headings.
+- Tailwind CSS 3.4: utilities and shared card styles in `@layer components`.
+- CSS Grid: flexible tracks and column/row spans for the testimonial arrangement.
+- Flexbox: alignment of each portrait with the graduate's name and status.
+- Mobile-first breakpoints in `rem`, relative font sizes, and content-sized cards.
+- Tailwind CLI and Autoprefixer: generation of the committed stylesheet.
+- Barlow Semi Condensed: the project's typeface, loaded through Google Fonts.
 
 ### Implementation
 
@@ -167,35 +164,41 @@ and detailed comparison with the challenge design remain future improvements.
 
 ### What I learned
 
-One of the main challenges was implementing a multi-column layout
-while preserving the natural reading order of the testimonials
-on smaller screens.
+The main responsive challenge was keeping the full testimonials readable at
+tablet widths. The final grid uses two columns from `48rem` and switches to four
+only at `64rem`. This gives the text more room between the mobile and desktop
+layouts. I learned to choose breakpoints around the space the content needs.
 
-I also explored how flexible grid tracks can prevent unwanted
-horizontal overflow:
+Flexible tracks also need flexible content. The four-column Tailwind utility
+generates:
 
 ```css
 grid-template-columns: repeat(4, minmax(0, 1fr));
 ```
 
-Combining flexible grid tracks with `min-width: 0`, automatic
-row heights, and responsive breakpoints allows the cards
-to adapt to different screen sizes and text lengths.
+Combining those tracks with `min-width: 0`, wrapping text, and automatic row
+heights lets cards grow when text becomes larger. Clamping lines would hide part
+of a review, so the complete content remains visible instead.
 
-Another important lesson was separating visual positioning
-from the semantic order of HTML elements, ensuring that
-the layout remains accessible across different devices.
+Another challenge was placing Kira's card across two desktop rows while keeping
+her testimonial last on mobile. Keeping Daniel, Jonathan, Jeanette, Patrick, and
+Kira in that HTML order lets the mobile layout follow the source naturally.
+Grid placement handles the desktop arrangement without duplicating cards. This
+showed me why visual positioning and the document's reading order need to be
+considered separately.
 
 ### Continued development
 
-The next improvements for this solution are:
+The next improvement I would explore is self-hosting Barlow Semi Condensed in
+the two weights used here, 500 and 600. This would remove the Google Fonts
+request. I would compare font loading and layout stability before and after the
+change at mobile and desktop widths.
 
-- Improving reusable Tailwind CSS component architecture.
-- Further exploring advanced CSS Grid techniques.
-- Improving accessibility through manual testing.
-- Refining visual accuracy against the challenge design.
-- Exploring self-hosted fonts for better performance.
-- Deploying the updated Tailwind CSS implementation.
+Further work for this solution includes:
+
+- Manually checking heading navigation and testimonial order with a screen reader.
+- Checking browser zoom and visual accuracy against the challenge design.
+- Deploying the current Tailwind implementation and checking it against the screenshots.
 
 ## Links
 

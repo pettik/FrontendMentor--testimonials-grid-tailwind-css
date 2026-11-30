@@ -15,7 +15,7 @@
 
 @layer components {
   .testimonial {
-    @apply relative isolate min-w-0 rounded-lg px-8 pb-8 shadow-testimonial;
+    @apply relative isolate min-w-0 rounded-md px-8 pb-8 shadow-testimonial;
     --testimonial-muted: hsl(0 0% 100% / 0.9);
     padding-inline: min(2rem, 8.533333vw);
     padding-top: 1.625rem;

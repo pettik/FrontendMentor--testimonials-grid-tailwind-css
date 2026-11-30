@@ -10,7 +10,7 @@ module.exports = {
     },
     extend: {
       colors: {
-        page: 'hsl(210 46% 95%)',
+        page: '#f5f5f5',
         violet: 'hsl(263 55% 52%)',
         lavender: '#a775f1',
         'slate-blue': 'hsl(217 19% 35%)',
@@ -23,7 +23,7 @@ module.exports = {
         testimonials: '69.375rem',
       },
       boxShadow: {
-        testimonial: '2.5rem 3.75rem 3.125rem -2.9375rem hsl(217 19% 35% / 0.25)',
+        testimonial: '2.5rem 3.75rem 3.125rem hsl(217 19% 35% / 0.25)',
       },
     },
   },
